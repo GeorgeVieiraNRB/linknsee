@@ -1,5 +1,74 @@
 @import "tailwindcss";
 
+/* Tokens compartilhados pelo painel e pelos gráficos. */
+@theme static {
+  --color-dashboard-background: #11263b;
+  --color-dashboard-navigation: #007a70;
+  --color-dashboard-action: #d1f45a;
+  --color-dashboard-text: #ffffff;
+  --color-dashboard-text-muted: #c7d5e2;
+  --color-dashboard-surface: #18334b;
+  --color-dashboard-divider: #3b566d;
+  --color-dashboard-action-border: #081829;
+  --color-dashboard-on-action: var(--color-dashboard-background);
+  --color-dashboard-field: #f4f7fa;
+  --color-dashboard-on-field: var(--color-dashboard-background);
+
+  --color-gradient-page-end: #0b1a2b;
+  --color-gradient-navigation-end: #00564f;
+  --color-gradient-surface-end: #142a40;
+  --color-gradient-hero-end: #0d4747;
+  --color-gradient-field-end: #e8eff5;
+  --color-gradient-action-end: #bdeb48;
+
+  --background-image-gradient-page: linear-gradient(
+    135deg var(--gradient-interpolation),
+    var(--color-dashboard-background),
+    var(--color-gradient-page-end)
+  );
+  --background-image-gradient-navigation: linear-gradient(
+    135deg var(--gradient-interpolation),
+    var(--color-dashboard-navigation),
+    var(--color-gradient-navigation-end)
+  );
+  --background-image-gradient-surface: linear-gradient(
+    135deg var(--gradient-interpolation),
+    var(--color-dashboard-surface),
+    var(--color-gradient-surface-end)
+  );
+  --background-image-gradient-hero: linear-gradient(
+    135deg var(--gradient-interpolation),
+    var(--color-gradient-hero-end),
+    var(--color-dashboard-surface)
+  );
+  --background-image-gradient-field: linear-gradient(
+    135deg var(--gradient-interpolation),
+    var(--color-dashboard-field),
+    var(--color-gradient-field-end)
+  );
+  --background-image-gradient-action: linear-gradient(
+    135deg var(--gradient-interpolation),
+    var(--color-dashboard-action),
+    var(--color-gradient-action-end)
+  );
+
+  --color-chart-series-1: #70e1ca;
+  --color-chart-series-2: #9fbdff;
+  --color-chart-series-3: #d9b8ff;
+  --color-chart-total: #e5edf5;
+}
+
+
+:root {
+  --gradient-interpolation: ;
+}
+
+@supports (background-image: linear-gradient(135deg in oklab, #000, #fff)) {
+  :root {
+    --gradient-interpolation: in oklab;
+  }
+}
+
 :root {
   --background: #ffffff;
   --foreground: #171717;
