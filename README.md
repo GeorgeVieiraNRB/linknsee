@@ -1,10 +1,14 @@
 # Link'n See
 
+![Símbolo do Link’n See](public/brand/icon-linknsee.svg)
+
 Encurtador de URLs que permite criar links curtos sem login. Na primeira versão, quem cria links com uma conta pode acompanhar os acessos aos próprios links e comparar o desempenho de diferentes canais de divulgação.
 
 **Domínio previsto** — `linknsee.com`.
 
 **Status** — Base do Next.js inicializada. O encurtamento, a autenticação e o analytics estão planejados.
+
+Veja o [guia de identidade visual](docs/design/identity.md) e o [protótipo interativo no Figma](https://www.figma.com/proto/VmDkBOeV2QB2V2eIGHRRfP/Link-n-See?node-id=19-46&scaling=scale-down).
 
 ## Execução local
 
