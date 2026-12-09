@@ -21,25 +21,25 @@ npm run dev
 
 Abra [localhost:3000](http://localhost:3000). O servidor exibe a página inicial do Next.js nesta etapa.
 
-| Comando | Ação |
-| --- | --- |
-| `npm run lint` | Verifica o código com ESLint. |
-| `npm run build` | Gera a compilação de produção. |
-| `npm start` | Inicia a compilação de produção após o build. |
+| Comando         | Ação                                          |
+| --------------- | --------------------------------------------- |
+| `npm run lint`  | Verifica o código com Biome.                  |
+| `npm run build` | Gera a compilação de produção.                |
+| `npm start`     | Inicia a compilação de produção após o build. |
 
 ## Requisitos funcionais
 
-| ID    | Requisito                                                                                                                                                                                            |
-| ----- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| RF-01 | Criar um link curto com ou sem login, validar a URL de destino e gerar um código único. Links criados sem login são públicos e não expiram por padrão. |
-| RF-02 | Redirecionar visitantes de um link ativo diretamente ao destino com HTTP `302`. Links bloqueados deixam de redirecionar.                                                                             |
-| RF-03 | Entrar com Google via OpenID Connect (OIDC) ou com e-mail e senha. O cadastro por e-mail inclui verificação e recuperação de senha.                                                                  |
-| RF-04 | Manter a sessão, permitir sair e listar os links da própria conta.                                                                                                                                   |
-| RF-05 | Permitir ao titular criar variações com código curto, nome e descrição próprios. Todas compartilham o destino do link principal.                                                                     |
-| RF-06 | Registrar eventos de acesso para analytics apenas em links criados com login e classificar automações conhecidas, como geradores de prévias de links. |
+| ID    | Requisito                                                                                                                                                                                                                                                 |
+| ----- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| RF-01 | Criar um link curto com ou sem login, validar a URL de destino e gerar um código único. Links criados sem login são públicos e não expiram por padrão.                                                                                                    |
+| RF-02 | Redirecionar visitantes de um link ativo diretamente ao destino com HTTP `302`. Links bloqueados deixam de redirecionar.                                                                                                                                  |
+| RF-03 | Entrar com Google via OpenID Connect (OIDC) ou com e-mail e senha. O cadastro por e-mail inclui verificação e recuperação de senha.                                                                                                                       |
+| RF-04 | Manter a sessão, permitir sair e listar os links da própria conta.                                                                                                                                                                                        |
+| RF-05 | Permitir ao titular criar variações com código curto, nome e descrição próprios. Todas compartilham o destino do link principal.                                                                                                                          |
+| RF-06 | Registrar eventos de acesso para analytics apenas em links criados com login e classificar automações conhecidas, como geradores de prévias de links.                                                                                                     |
 | RF-07 | Permitir que o titular consulte as estatísticas dos próprios links, com totais e séries por período, distribuições por navegador, dispositivo e sistema operacional, o consolidado do link principal e a comparação de acessos filtrados entre variações. |
-| RF-08 | Receber denúncias, permitir o bloqueio de links abusivos e limitar o uso por conta e IP.                                                                                                             |
-| RF-09 | Permitir a exclusão da conta e dos dados associados, revogar suas sessões e desativar seus códigos públicos.                                                                                         |
+| RF-08 | Receber denúncias, permitir o bloqueio de links abusivos e limitar o uso por conta e IP.                                                                                                                                                                  |
+| RF-09 | Permitir a exclusão da conta e dos dados associados, revogar suas sessões e desativar seus códigos públicos.                                                                                                                                              |
 
 ### Autenticação
 
@@ -154,7 +154,7 @@ Os itens abaixo ficam para avaliação após a primeira versão.
 
 | Área           | Itens                                                                                                                                                                                                                                |
 | -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Links anônimos | Vincular a uma conta links criados sem login, coletar seus eventos de acesso para analytics e consultar suas estatísticas. |
+| Links anônimos | Vincular a uma conta links criados sem login, coletar seus eventos de acesso para analytics e consultar suas estatísticas.                                                                                                           |
 | Gerenciamento  | Alias personalizado, expiração configurável, desativação pelo titular, edição de destino, busca, organização, QR Codes e domínios personalizados. Quando a edição de destino for implementada, a mudança afetará todas as variações. |
 | Analytics      | Origem do tráfego, geolocalização, visitantes únicos estimados, exportação CSV e pontuação avançada de bots.                                                                                                                         |
 | Monetização    | Anúncios na plataforma, anúncios durante o redirecionamento e planos pagos.                                                                                                                                                          |
